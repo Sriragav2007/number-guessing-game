@@ -4,7 +4,7 @@ def number_guessing_game():
     print("Welcome to the Number Guessing Game!")
     
     # Difficulty selection
-    print("\nSelect difficulty:")
+    print("\nSelect difficulty:") #test
     print("1. Easy (1-50, 10 attempts)")
     print("2. Medium (1-100, 7 attempts)")
     print("3. Hard (1-200, 5 attempts)")
